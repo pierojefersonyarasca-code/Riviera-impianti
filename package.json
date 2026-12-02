@@ -1,0 +1,8 @@
+{
+  "name": "riviera-impianti",
+  "private": true,
+  "dependencies": {
+    "busboy": "1.6.0",
+    "nodemailer": "^7.0.11"
+  }
+}
