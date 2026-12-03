@@ -4,7 +4,11 @@
   "dependencies": {
     "busboy": "1.6.0",
     "nodemailer": "^7.0.11",
-    "sharp": "^0.34.5"
+    "sharp": "^0.34.5",
+    "@fontsource/inter": "^5.2.0",
+    "@fontsource/space-grotesk": "^5.2.0",
+    "@fontsource/archivo": "^5.2.0",
+    "@fontsource/ibm-plex-sans": "^5.2.0"
   },
   "scripts": {
     "postinstall": "node scripts/optimize-images.cjs"
